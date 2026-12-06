@@ -13,6 +13,7 @@ class CustomFileReader {
     /**
      * The scanner that will read the dictionary
      */
+
     private final String path;
 
     /**
