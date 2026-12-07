@@ -82,11 +82,10 @@ class CustomFileReader {
     void findNewWord(final CharSequence letter) throws FileNotFoundException {
             String word;
             try (Scanner s=createScanner()) {
-                word=s.next();
 
-                while (!word.contains(letter)) {
+                do {
                     word=s.next();
-                }
+                } while (!word.contains(letter));
             }
             newSentence=newSentence + word + " ";
         }
